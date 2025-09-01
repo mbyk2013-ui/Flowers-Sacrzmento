@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sacramento Flowers — Кому цветок, кому букет</title>
+  <meta name="description" content="Современная мастерская букетов в Сакраменто: свадьбы, доставка день-в-день, авторские композиции." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a class="brand" href="#top">
+        <img src="logo.svg" alt="Sacramento Flowers" width="36" height="36">
+        <span>Sacramento Flowers</span>
+      </a>
+      <nav class="nav">
+        <a href="#catalog">Каталог</a>
+        <a href="#weddings">Свадьбы</a>
+        <a href="#delivery">Доставка</a>
+        <a href="#contact" class="btn btn--sm">Связаться</a>
+      </nav>
+      <button class="burger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-media" role="img" aria-label="Нежный букет на фоне Сакраменто"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Сакраменто, Калифорния</p>
+        <h1>Кому цветок, кому букет — всегда от сердца</h1>
+        <p class="sub">Авторские букеты, свадебная флористика и быстрая доставка по всему городу.</p>
+        <div class="hero-actions">
+          <a href="#catalog" class="btn">Каталог</a>
+          <a href="tel:+19160000000" class="btn btn--ghost">+1 (916) 000‑0000</a>
+        </div>
+        <p class="note">Доставка день‑в‑день при заказе до 16:00.</p>
+      </div>
+    </section>
+
+    <section id="catalog" class="section">
+      <div class="container">
+        <h2>Каталог</h2>
+        <div class="grid cards">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1200&auto=format&fit=crop" alt="Сакраменто Роуз" loading="lazy">
+            <div class="card-body">
+              <h3>«Сакраменто Роуз»</h3>
+              <p>Пудровые розы, эвкалипт, ранункулюс.</p>
+              <div class="price">$69</div>
+              <div class="card-actions">
+                <a class="btn btn--sm" href="#order" data-product="Сакраменто Роуз">Заказать</a>
+                <button class="btn btn--sm btn--ghost add-to-cart" data-title="Сакраменто Роуз" data-price="69">В корзину</button>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1491002052546-bf38f186af56?q=80&w=1200&auto=format&fit=crop" alt="Midtown" loading="lazy">
+            <div class="card-body">
+              <h3>«Midtown»</h3>
+              <p>Пионы, тюльпаны, маттиола.</p>
+              <div class="price">$89</div>
+              <div class="card-actions">
+                <a class="btn btn--sm" href="#order" data-product="Midtown">Заказать</a>
+                <button class="btn btn--sm btn--ghost add-to-cart" data-title="Midtown" data-price="89">В корзину</button>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1487139975590-b4f1dce9b035?q=80&w=1200&auto=format&fit=crop" alt="Old Sacramento" loading="lazy">
+            <div class="card-body">
+              <h3>«Old Sacramento»</h3>
+              <p>Лаконично: 7 роз, лента, крафт.</p>
+              <div class="price">$39</div>
+              <div class="card-actions">
+                <a class="btn btn--sm" href="#order" data-product="Old Sacramento">Заказать</a>
+                <button class="btn btn--sm btn--ghost add-to-cart" data-title="Old Sacramento" data-price="39">В корзину</button>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1509043759401-136742328bb3?q=80&w=1200&auto=format&fit=crop" alt="River Park" loading="lazy">
+            <div class="card-body">
+              <h3>«River Park»</h3>
+              <p>Корзина с сезонными цветами.</p>
+              <div class="price">$119</div>
+              <div class="card-actions">
+                <a class="btn btn--sm" href="#order" data-product="River Park">Заказать</a>
+                <button class="btn btn--sm btn--ghost add-to-cart" data-title="River Park" data-price="119">В корзину</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="cta-row">
+          <a class="btn" href="#custom">Собрать свой букет</a>
+          <a class="link" id="downloadPrice" href="price-list.pdf" download>Скачать прайс‑лист</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="weddings" class="section section--alt">
+      <div class="container">
+        <div class="split">
+          <div>
+            <h2>Свадебная флористика</h2>
+            <ul class="check">
+              <li>Mood‑борд за 48 часов</li>
+              <li>Три сметы под разный бюджет</li>
+              <li>Монтаж/демонтаж «под ключ»</li>
+            </ul>
+            <a href="#contact" class="btn">Консультация</a>
+          </div>
+          <img class="rounded" src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=1200&auto=format&fit=crop" alt="Свадебный букет">
+        </div>
+      </div>
+    </section>
+
+    <section id="delivery" class="section">
+      <div class="container">
+        <h2>Доставка по Сакраменто</h2>
+        <div class="grid three">
+          <div class="feature"><h3>День‑в‑день</h3><p>Заказы до 16:00 доставим сегодня.</p></div>
+          <div class="feature"><h3>Трекер</h3><p>Ссылка на маршрут курьера в SMS.</p></div>
+          <div class="feature"><h3>Открытка</h3><p>Бесплатный текст «Кому цветок, кому букет…»</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section--alt">
+      <div class="container contact">
+        <div>
+          <h2>Контакты</h2>
+          <ul class="list">
+            <li>Телефон: <a href="tel:+19160000000">+1 (916) 000‑0000</a></li>
+            <li>WhatsApp: <a href="https://wa.me/19160000000" target="_blank" rel="noopener">wa.me/19160000000</a></li>
+            <li>Email: <a href="mailto:orders@sacflowers.example">orders@sacflowers.example</a></li>
+            <li>Instagram: <a href="#" aria-label="Instagram">@sac.flowers</a></li>
+          </ul>
+        </div>
+        <form id="quickOrder" class="quick-order" aria-label="Быстрый заказ">
+          <h3>Быстрый заказ</h3>
+          <label>Имя <input name="name" required placeholder="Как к вам обращаться?"></label>
+          <label>Телефон <input name="phone" required placeholder="+1 (916)…"></label>
+          <label>Сообщение <textarea name="message" rows="3" placeholder="Что заказать и когда доставить?"></textarea></label>
+          <button class="btn" type="submit">Отправить</button>
+          <p class="muted">Нажимая «Отправить», вы соглашаетесь с обработкой персональных данных.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer">
+      <div class="brand-row">
+        <img src="logo.svg" alt="" width="28" height="28">
+        <strong>Sacramento Flowers</strong>
+      </div>
+      <p>© <span id="year"></span> Sacramento Flowers. Сделано в Сакраменто.</p>
+      <nav class="footer-nav">
+        <a href="#top">Наверх</a>
+        <a href="#delivery">Доставка</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="cart-toast" id="cartToast" role="status" aria-live="polite" hidden>Добавлено в корзину</div>
+  <script src="script.js"></script>
+</body>
+</html>
